@@ -15,4 +15,18 @@ public:
     void calculateTotal() {
         total = num1 + num2 + num3 + num4 + num5;
     }
+    void displayTotal() {
+        cout << "Total sum = " << total << endl;
+    }
+};
+
+int main() {
+    Adder obj;              
+    obj.getNumbers();  
+    obj.calculateTotal();   
+    obj.displayTotal();      
+
+    return 0;
+}
+
 
